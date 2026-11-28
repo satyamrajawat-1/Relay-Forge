@@ -12,7 +12,7 @@ const createExperimentHandler = async(req:Request, res:Response) => {
     res.status(201).json({success: true, data: experiment})
 }
 
-const listExperimentsHandler = async(req:Request, res:Response) => {
+const listExperimentsHandler = async(_req:Request, res:Response) => {
     const experiments = await listExperiments()
     res.status(200).json({success: true, data: experiments})
 }
